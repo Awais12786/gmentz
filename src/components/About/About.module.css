@@ -1,0 +1,342 @@
+.aboutSectionWrapper {
+    --bg-primary: #F7F5F0;     /* Parchment Cream */
+    --primary-navy: #102A43;   /* Deep Navy */
+    --accent-gold: #FFB800;    /* Vibrant Gold */
+    --text-muted: #486581;      /* Slate Grey for soft reading */
+    --font-outfit: 'Outfit', sans-serif;
+    --font-inter: 'Inter', sans-serif;
+
+    background-color: var(--bg-primary);
+    padding: 100px 24px;
+    font-family: var(--font-inter);
+    color: var(--primary-navy);
+    overflow: hidden;
+    position: relative;
+}
+
+.aboutContainer {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+/* --- LEFT SIDE: ORGANIC BLOB VISUALS --- */
+.visualColumn {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    min-height: 480px;
+}
+
+/* Decorative Background Dots */
+.visualDots {
+    position: absolute;
+    bottom: -20px;
+    left: 20px;
+    width: 120px;
+    height: 120px;
+    background-image: radial-gradient(var(--accent-gold) 1.5px, transparent 1.5px);
+    background-size: 16px 16px;
+    opacity: 0.65;
+    z-index: 1;
+}
+
+/* Organic Background Blob Shadow/Backplate */
+.blobBackplate {
+    position: absolute;
+    width: 88%;
+    height: 88%;
+    background: rgba(16, 42, 67, 0.05);
+    border-radius: 48% 52% 68% 32% / 45% 55% 45% 55%;
+    transform: rotate(-6deg);
+    z-index: 1;
+}
+
+/* Fluid Border Shape (Matches outline style from Reference Image) */
+.blobOutlineSvg {
+    position: absolute;
+    width: 105%;
+    height: 105%;
+    z-index: 2;
+    pointer-events: none;
+    stroke: var(--accent-gold);
+    stroke-width: 2;
+    stroke-dasharray: 8 4;
+    animation: slowSpin 25s linear infinite;
+}
+
+/* Primary Masked Image Container (Fluid organic shape) */
+.imageBlobMask {
+    position: relative;
+    width: 82%;
+    aspect-ratio: 1 / 1;
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+    overflow: hidden;
+    z-index: 3;
+    box-shadow: 0px 25px 50px -12px rgba(16, 42, 67, 0.15);
+    background-color: var(--primary-navy);
+    transition: border-radius 1s ease-in-out;
+    animation: blobMorph 12s ease-in-out infinite alternate;
+}
+
+.imageBlobMask img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.05);
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.imageBlobMask:hover img {
+    transform: scale(1.12);
+}
+
+/* Top Abstract Line stroke decoration */
+.abstractDecor {
+    position: absolute;
+    top: -10px;
+    left: 10%;
+    width: 70px;
+    height: auto;
+    opacity: 0.8;
+    z-index: 4;
+}
+
+/* --- RIGHT SIDE: CONTENT & TYPOGRAPHY --- */
+.contentColumn {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    z-index: 10;
+}
+
+/* Welcome Tag */
+.tagline {
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--accent-gold);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tagline::after {
+    content: '';
+    width: 40px;
+    height: 2px;
+    background-color: var(--accent-gold);
+    display: inline-block;
+}
+
+/* Heading */
+.heading {
+    font-family: var(--font-outfit);
+    font-size: 46px;
+    line-height: 1.15;
+    font-weight: 800;
+    color: var(--primary-navy);
+    margin-bottom: 24px;
+    position: relative;
+}
+
+/* Subtle underline highlighting for "brighter future" concept */
+.highlight {
+    position: relative;
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.highlight::after {
+    content: '';
+    position: absolute;
+    bottom: 4px;
+    left: 0;
+    width: 100%;
+    height: 8px;
+    background-color: rgba(255, 184, 0, 0.25);
+    z-index: -1;
+    border-radius: 4px;
+}
+
+/* Copy paragraphs */
+.description {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+}
+
+.description strong {
+    color: var(--primary-navy);
+    font-weight: 600;
+}
+
+/* --- MODERNISED CTA BUTTON (New Styling) --- */
+.learnMoreBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    background-color: transparent;
+    border: 2px solid var(--primary-navy);
+    color: var(--primary-navy);
+    padding: 10px 24px;
+    border-radius: 50px;
+    font-family: var(--font-inter);
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    margin-top: 16px;
+    width: fit-content;
+    box-shadow: 0 4px 14px rgba(16, 42, 67, 0.05);
+}
+
+.btnText {
+    position: relative;
+    z-index: 3;
+    transition: color 0.4s ease;
+}
+
+/* Golden Micro-Circle Arrow container */
+.arrowCircle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background-color: var(--accent-gold);
+    border-radius: 50%;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    position: relative;
+    z-index: 3;
+}
+
+.arrowCircle svg {
+    width: 14px;
+    height: 14px;
+    fill: none;
+    stroke: var(--primary-navy);
+    stroke-width: 2.5;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Sliding backdrop background element */
+.learnMoreBtn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--primary-navy);
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 2;
+    border-radius: 46px;
+}
+
+/* Premium Micro-Interactions on hover */
+.learnMoreBtn:hover {
+    box-shadow: 0 10px 25px rgba(16, 42, 67, 0.12);
+    transform: translateY(-2px);
+    border-color: var(--primary-navy);
+}
+
+.learnMoreBtn:hover::before {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+.learnMoreBtn:hover .btnText {
+    color: #ffffff;
+}
+
+.learnMoreBtn:hover .arrowCircle {
+    background-color: #ffffff;
+    transform: translateX(4px);
+}
+
+.learnMoreBtn:hover .arrowCircle svg {
+    stroke: var(--primary-navy);
+    transform: translateX(1px);
+}
+
+/* --- KEYFRAMES FOR ORGANIC MOTION --- */
+@keyframes blobMorph {
+    0% {
+        border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+    }
+    50% {
+        border-radius: 53% 47% 43% 57% / 51% 39% 61% 49%;
+    }
+    100% {
+        border-radius: 42% 58% 70% 30% / 45% 45% 55% 55%;
+    }
+}
+
+@keyframes slowSpin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* --- RESPONSIVE MEDIA QUERIES --- */
+@media (max-width: 1024px) {
+    .aboutContainer {
+        gap: 50px;
+    }
+    .heading {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 768px) {
+    .aboutSectionWrapper {
+        padding: 70px 20px;
+    }
+    .aboutContainer {
+        grid-template-columns: 1fr;
+        gap: 60px;
+        text-align: left;
+    }
+    .visualColumn {
+        min-height: auto;
+        order: -1; /* Keep visual on top on mobile stack */
+    }
+    .imageBlobMask {
+        width: 75%;
+        max-width: 360px;
+    }
+    .blobOutlineSvg {
+        width: 95%;
+        height: 95%;
+    }
+    .heading {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 480px) {
+    .heading {
+        font-size: 30px;
+    }
+    .tagline {
+        font-size: 12px;
+    }
+}

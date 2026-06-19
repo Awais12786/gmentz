@@ -1,0 +1,301 @@
+.processSectionWrapper {
+  --bg-white: #FFFFFF;       /* Crisp White for contrast against previous sections */
+  --primary-navy: #102A43;   /* Deep Navy */
+  --accent-gold: #FFB800;    /* Vibrant Gold */
+  --text-muted: #486581;     /* Slate Grey */
+  --font-outfit: 'Outfit', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+
+  background-color: var(--bg-white);
+  padding: 100px 24px;
+  font-family: var(--font-inter);
+  color: var(--primary-navy);
+  overflow: hidden;
+}
+
+.processContainer {
+  max-width: 1000px; /* Slightly narrower for focused timeline reading */
+  margin: 0 auto;
+}
+
+/* --- HEADER STYLES --- */
+.processHeader {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.processTagline {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--accent-gold);
+  margin-bottom: 16px;
+  display: inline-block;
+}
+
+.processHeading {
+  font-family: var(--font-outfit);
+  font-size: 42px;
+  line-height: 1.2;
+  font-weight: 800;
+  color: var(--primary-navy);
+  margin: 0;
+}
+
+/* --- TIMELINE LAYOUT --- */
+.timelineWrapper {
+  position: relative;
+  padding: 20px 0;
+}
+
+/* The Central Dashed Line */
+.timelineWrapper::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  border-left: 2px dashed rgba(16, 42, 67, 0.15); /* Soft navy dashed line */
+  z-index: 1;
+}
+
+.timelineStep {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 80px;
+  position: relative;
+}
+
+.timelineStep:last-child {
+  margin-bottom: 0;
+}
+
+/* Middle Step Number Circle */
+.stepIndicator {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 54px;
+  height: 54px;
+  background-color: var(--bg-white);
+  border: 2px solid rgba(16, 42, 67, 0.1);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  box-shadow: 0 4px 10px rgba(16, 42, 67, 0.05);
+  transition: all 0.3s ease;
+}
+
+.stepLabel {
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  line-height: 1;
+  margin-bottom: 2px;
+}
+
+.stepNum {
+  font-family: var(--font-outfit);
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--primary-navy);
+  line-height: 1;
+}
+
+.timelineStep:hover .stepIndicator {
+  border-color: var(--accent-gold);
+  transform: translateX(-50%) scale(1.1);
+  box-shadow: 0 8px 20px rgba(255, 184, 0, 0.2);
+}
+
+/* Left and Right Content Blocks */
+.stepContent, .stepVisual {
+  width: calc(50% - 60px); /* 50% minus gap from center line */
+}
+
+/* Content Styling */
+.stepTitle {
+  font-family: var(--font-outfit);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--primary-navy);
+  margin-bottom: 12px;
+}
+
+.stepDesc {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* Decorative dashed underline (Reference Match) */
+.stepDivider {
+  margin-top: 16px;
+  width: 40px;
+  height: 2px;
+  border-bottom: 2px dotted rgba(16, 42, 67, 0.2);
+}
+
+/* Visual/Icon Styling - Class Names Updated to Prevent Conflict */
+.processIconCircle {
+  width: 100px;
+  height: 100px;
+  background-color: var(--primary-navy);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 15px 35px rgba(16, 42, 67, 0.15);
+  position: relative;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Resetting any global Elementor/Previous Section clashes */
+.processIconCircle :global(.material-symbols-outlined) {
+  font-size: 40px !important;
+  color: var(--accent-gold) !important;
+  position: relative !important;
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  top: auto !important;
+  left: auto !important;
+  bottom: auto !important;
+  right: auto !important;
+  transform: none !important;
+  line-height: 1 !important;
+}
+
+.timelineStep:hover .processIconCircle {
+  transform: translateY(-5px);
+}
+
+/* Background glow behind icons */
+.processIconWrap {
+  position: relative;
+  display: inline-block;
+}
+
+.processIconWrap::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 120%;
+  height: 120%;
+  background: radial-gradient(circle, rgba(255,184,0,0.15) 0%, rgba(255,255,255,0) 70%);
+  border-radius: 50%;
+  z-index: 0;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.timelineStep:hover .processIconWrap::before {
+  opacity: 1;
+}
+
+/* --- ALTERNATING LOGIC (Zig-Zag Pattern) --- */
+
+/* Odd Steps (1, 3): Content Left, Icon Right */
+.timelineStep:nth-child(odd) .stepContent {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+.timelineStep:nth-child(odd) .stepVisual {
+  display: flex;
+  justify-content: flex-start;
+}
+
+/* Even Steps (2, 4): Icon Left, Content Right */
+.timelineStep:nth-child(even) {
+  flex-direction: row-reverse;
+}
+.timelineStep:nth-child(even) .stepContent {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.timelineStep:nth-child(even) .stepVisual {
+  display: flex;
+  justify-content: flex-end;
+}
+
+
+/* --- RESPONSIVE MOBILE DESIGN --- */
+@media (max-width: 768px) {
+  .processSectionWrapper {
+      padding: 70px 20px;
+  }
+  .processHeading {
+      font-size: 34px;
+  }
+  .processHeader {
+      margin-bottom: 60px;
+  }
+  
+  /* Shift timeline line to the left edge */
+  .timelineWrapper::before {
+      left: 27px;
+      transform: none;
+  }
+
+  .timelineStep, 
+  .timelineStep:nth-child(even) {
+      flex-direction: column;
+      align-items: flex-start;
+      margin-bottom: 60px;
+      padding-left: 80px; /* Space for the shifted timeline line */
+  }
+
+  .stepIndicator {
+      left: 0;
+      transform: none;
+  }
+
+  .timelineStep:hover .stepIndicator {
+      transform: scale(1.1);
+  }
+
+  .stepContent, 
+  .stepVisual {
+      width: 100%;
+  }
+
+  /* Override alignments to be strictly left-aligned on mobile */
+  .timelineStep:nth-child(odd) .stepContent,
+  .timelineStep:nth-child(even) .stepContent {
+      text-align: left;
+      align-items: flex-start;
+  }
+
+  .stepVisual {
+      margin-top: 24px; /* Space between text and icon on mobile */
+  }
+
+  .timelineStep:nth-child(odd) .stepVisual,
+  .timelineStep:nth-child(even) .stepVisual {
+      justify-content: flex-start;
+  }
+  
+  .processIconCircle {
+      width: 80px;
+      height: 80px;
+  }
+  .processIconCircle :global(.material-symbols-outlined) {
+      font-size: 32px !important;
+  }
+}

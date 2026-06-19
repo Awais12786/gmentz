@@ -1,0 +1,236 @@
+.reviewsSection {
+  --bg-cream: #F7F5F0;
+  --primary-navy: #102A43;
+  --accent-gold: #FFB800;
+  --text-muted: #486581;
+  --card-bg: #FFFFFF;
+  
+  padding: 120px 24px;
+  background-color: var(--bg-cream);
+  overflow: hidden;
+  position: relative;
+  font-family: 'Inter', sans-serif;
+}
+
+.reviewsContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.reviewsHeader {
+  text-align: center;
+  margin-bottom: 80px;
+  position: relative;
+  z-index: 10;
+}
+
+.reviewsTagline {
+  color: var(--accent-gold);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 13px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.reviewsTitle {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(32px, 5vw, 46px);
+  color: var(--primary-navy);
+  font-weight: 800;
+  margin: 0;
+  position: relative;
+  display: inline-block;
+}
+
+.titleHighlight {
+  position: relative;
+  display: inline-block;
+}
+
+.underlineSvg {
+  position: absolute;
+  bottom: -15px;
+  left: 0;
+  width: 100%;
+  height: auto;
+  stroke: var(--accent-gold);
+  stroke-width: 3;
+  fill: none;
+  stroke-linecap: round;
+  z-index: -1;
+}
+
+.carouselWrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 10;
+}
+
+.embla {
+  overflow: hidden;
+  padding: 20px 0 40px; /* Space for shadow and hover effect */
+  margin: -20px 0 0; /* Offset padding */
+}
+
+.emblaContainer {
+  display: flex;
+  margin-left: -20px;
+}
+
+.emblaSlide {
+  flex: 0 0 100%; /* Mobile: 1 card */
+  min-width: 0;
+  padding-left: 20px;
+}
+
+@media (min-width: 768px) {
+  .emblaSlide {
+    flex: 0 0 50%; /* Tablet: 2 cards */
+  }
+}
+
+@media (min-width: 1024px) {
+  .emblaSlide {
+    flex: 0 0 35%; /* Desktop: ~2.8 cards showing */
+  }
+}
+
+.gridCard {
+  background: var(--card-bg);
+  padding: 35px;
+  border-radius: 24px;
+  box-shadow: 0 15px 35px rgba(16, 42, 67, 0.04);
+  border: 1px solid rgba(16, 42, 67, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  height: 100%;
+  transition: all 0.3s ease;
+  cursor: grab;
+}
+
+.gridCard:active {
+  cursor: grabbing;
+}
+
+.gridCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(16, 42, 67, 0.08);
+  border-color: var(--accent-gold);
+}
+
+.studentInfo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.studentAvatar {
+  width: 56px;
+  height: 56px;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 18px;
+  font-family: 'Outfit', sans-serif;
+  flex-shrink: 0;
+}
+
+.studentDetails h4 {
+  font-family: 'Outfit', sans-serif;
+  color: var(--primary-navy);
+  font-size: 18px;
+  margin: 0 0 4px 0;
+}
+
+.studentDetails p {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.reviewText {
+  font-size: 16px;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Controls */
+.carouselControls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.navButton {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid rgba(16, 42, 67, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--primary-navy);
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(16, 42, 67, 0.05);
+}
+
+.navButton:hover:not(.disabled) {
+  background: var(--primary-navy);
+  color: #fff;
+  border-color: var(--primary-navy);
+  transform: scale(1.05);
+}
+
+.navButton.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.navButton svg {
+  width: 24px;
+  height: 24px;
+}
+
+.pagination {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.dotButton {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(16, 42, 67, 0.2);
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.3s ease;
+}
+
+.dotButton:hover {
+  background: rgba(16, 42, 67, 0.4);
+}
+
+.dotSelected {
+  background: var(--accent-gold);
+  width: 24px;
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .reviewsSection { padding: 80px 20px; }
+}

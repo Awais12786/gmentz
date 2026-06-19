@@ -1,0 +1,229 @@
+.trustSectionWrapper {
+  --bg-primary: #F7F5F0;     /* Parchment Cream */
+  --primary-navy: #102A43;   /* Deep Navy */
+  --accent-gold: #FFB800;    /* Vibrant Gold */
+  --text-muted: #486581;     /* Slate Grey for soft reading */
+  --card-bg: #FFFFFF;        /* Crisp White for Cards */
+  --font-outfit: 'Outfit', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+
+  background-color: var(--bg-primary);
+  padding: 100px 24px;
+  font-family: var(--font-inter);
+  color: var(--primary-navy);
+  overflow: hidden;
+}
+
+.trustContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+/* --- LEFT SIDE: 2x2 CARDS GRID --- */
+.trustGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.trustCard {
+  background-color: var(--card-bg);
+  border: 1px solid rgba(16, 42, 67, 0.06);
+  border-radius: 16px;
+  padding: 40px 30px;
+  box-shadow: 0 10px 30px rgba(16, 42, 67, 0.02);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.trustCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(16, 42, 67, 0.06);
+  border-color: rgba(255, 184, 0, 0.4);
+}
+
+/* Organic Blob Icon Wrapper (Matches Reference Image perfectly) */
+.blobIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  background-color: var(--accent-gold);
+  /* Organic dynamic shape */
+  border-radius: 48% 52% 68% 32% / 54% 45% 55% 46%;
+  margin-bottom: 24px;
+  position: relative;
+  transition: border-radius 0.6s ease;
+}
+
+.trustCard:hover .blobIcon {
+  border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+}
+
+.blobIcon :global(.material-symbols-outlined) {
+  font-size: 32px;
+  color: var(--primary-navy);
+  z-index: 2;
+}
+
+.blobIcon::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  right: -4px;
+  width: 12px;
+  height: 12px;
+  background-color: var(--primary-navy);
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.trustCardTitle {
+  font-family: var(--font-outfit);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--primary-navy);
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+
+.trustCardText {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* --- RIGHT SIDE: CONTENT --- */
+.trustContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Pill Badge Tagline */
+.trustPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: rgba(16, 42, 67, 0.05);
+  padding: 8px 16px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--primary-navy);
+  margin-bottom: 24px;
+  width: fit-content;
+}
+
+.trustPill :global(.material-symbols-outlined) {
+  font-size: 16px;
+  color: var(--accent-gold);
+}
+
+/* Heading */
+.trustHeading {
+  font-family: var(--font-outfit);
+  font-size: 48px;
+  line-height: 1.15;
+  font-weight: 800;
+  color: var(--primary-navy);
+  margin-bottom: 24px;
+}
+
+.trustHighlight {
+  color: var(--accent-gold);
+}
+
+/* Paragraphs */
+.trustDesc {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin-bottom: 32px;
+}
+
+/* Modern CTA Button */
+.solidBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background-color: var(--primary-navy);
+  color: #ffffff;
+  padding: 14px 28px;
+  border-radius: 50px;
+  font-family: var(--font-inter);
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  width: fit-content;
+}
+
+.btnArrowWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: 1.5px solid rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.solidBtn :global(.material-symbols-outlined) {
+  font-size: 16px;
+  transition: transform 0.3s ease;
+}
+
+.solidBtn:hover {
+  background-color: var(--accent-gold);
+  color: var(--primary-navy);
+  box-shadow: 0 10px 20px rgba(255, 184, 0, 0.3);
+  transform: translateY(-2px);
+}
+
+.solidBtn:hover .btnArrowWrap {
+  border-color: var(--primary-navy);
+}
+
+.solidBtn:hover :global(.material-symbols-outlined) {
+  transform: translateX(2px) rotate(-45deg);
+}
+
+/* --- RESPONSIVE DESIGN --- */
+@media (max-width: 1024px) {
+  .trustContainer {
+      grid-template-columns: 1fr;
+      gap: 60px;
+  }
+  .trustContent {
+      order: -1; /* Move content above grid on mobile/tablet */
+      text-align: center;
+      align-items: center;
+  }
+  .trustHeading {
+      font-size: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .trustSectionWrapper {
+      padding: 70px 20px;
+  }
+  .trustHeading {
+      font-size: 34px;
+  }
+}
+
+@media (max-width: 600px) {
+  .trustGrid {
+      grid-template-columns: 1fr; /* 1 column grid for small phones */
+  }
+}

@@ -1,0 +1,82 @@
+.headerWrapper {
+  --primary-navy: #102A43;
+  --primary-cream: #F7F5F0;
+  --accent-gold: #FFB800;
+
+  background-color: var(--primary-cream);
+  padding: 8px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  scroll-behavior: smooth;
+}
+
+.logoText {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 22px;
+  color: var(--primary-navy);
+  text-decoration: none;
+  letter-spacing: -0.5px;
+  text-transform: uppercase;
+}
+
+.navContainer {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.navMenu {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.navLink {
+  text-decoration: none;
+  color: var(--primary-navy);
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.navLink:hover {
+  color: var(--accent-gold);
+}
+
+.headerActions {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.btnConsultation {
+  background: var(--accent-gold);
+  color: var(--primary-navy);
+  padding: 10px 24px;
+  border-radius: 50px;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  border: none;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.btnConsultation:hover {
+  transform: translateY(-2px);
+  background: #e6a600;
+  box-shadow: 0 4px 12px rgba(255, 184, 0, 0.25);
+}
+
+@media (max-width: 992px) {
+  .navMenu { display: none; }
+}
+
