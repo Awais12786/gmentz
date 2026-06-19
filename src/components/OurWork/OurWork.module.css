@@ -1,1 +1,138 @@
-/* Replaced by Tailwind CSS in OurWork.tsx */
+.bookCard {
+  display: flex;
+  flex-direction: row;
+  background-color: #ffffff;
+  border-radius: 1.25rem;
+  border: 1px solid #f0f0f0;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 1.5rem;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.bookImageWrap {
+  width: 160px;
+  min-width: 160px;
+  height: 210px;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background-color: #f3f4f6;
+  flex-shrink: 0;
+}
+
+.bookImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.bookContent {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.badge {
+  display: inline-block;
+  width: fit-content;
+  background-color: #FFF8E1;
+  color: #D49A00;
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+}
+
+.bookTitle {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #102A43;
+  line-height: 1.25;
+  margin: 0;
+  font-family: 'Outfit', 'Inter', sans-serif;
+}
+
+.bookDesc {
+  color: #627D98;
+  font-size: 0.875rem;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.featureList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-top: 0.25rem;
+}
+
+.featureItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: #486581;
+}
+
+.featureCheck {
+  color: #FFB800;
+  flex-shrink: 0;
+  font-size: 0.875rem;
+}
+
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  width: fit-content;
+  background-color: #0B2545;
+  color: #ffffff;
+  padding: 0.625rem 1.5rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-decoration: none;
+  margin-top: 0.5rem;
+  cursor: pointer;
+  white-space: nowrap;
+  border: none;
+  transition: opacity 0.2s;
+}
+
+.ctaButton:hover {
+  opacity: 0.9;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 640px) {
+  .bookCard {
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .bookImageWrap {
+    width: 100%;
+    min-width: unset;
+    height: 220px;
+  }
+
+  .bookTitle {
+    font-size: 1.125rem;
+  }
+
+  .ctaButton {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
+}
