@@ -6,8 +6,8 @@ import styles from './About.module.css';
 
 export default function About() {
   return (
-    <section id="about" className={`${styles.aboutSectionWrapper} px-4 sm:px-6 md:px-8 py-12 md:py-20`}>
-      <div className={`${styles.aboutContainer} flex flex-col md:flex-row items-center text-center md:text-left gap-8 md:gap-16`}>
+    <section id="about" className={styles.aboutSectionWrapper}>
+      <div className={styles.aboutContainer}>
         
         {/* LEFT COLUMN: PHOTO WITH ORGANIC FRAME */}
         <div className={styles.visualColumn}>
@@ -27,12 +27,11 @@ export default function About() {
           </svg>
 
           {/* Main Organic Image Blob Mask */}
-          <div className={`${styles.imageBlobMask} relative w-40 h-40 sm:w-48 sm:h-48 md:w-64 md:h-64 shrink-0 mx-auto md:mx-0 overflow-hidden rounded-full shadow-lg`}>
+          <div className={styles.imageBlobMask}>
             {/* Premium high-resolution student portrait styled placeholder */}
             <img 
               src="/about-us.jpg" 
               alt="David J. Shestokas - Attorney and Author" 
-              className="w-full h-full object-cover object-top"
             />
           </div>
 
@@ -45,10 +44,10 @@ export default function About() {
         <div className={styles.contentColumn}>
           
           {/* Welcome Tagline */}
-          <span className={`${styles.tagline} text-sm md:text-base font-bold text-blue-900 tracking-wider uppercase mb-2 block`}>The People's Lawyer</span>
+          <span className={styles.tagline}>The People's Lawyer</span>
           
           {/* Core Catchy Heading */}
-          <h2 className={`${styles.heading} text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-tight mb-6`}>
+          <h2 className={styles.heading}>
             Meet David J. <span className={styles.highlight}>Shestokas</span>
           </h2>
 
@@ -62,12 +61,12 @@ export default function About() {
           </p>
 
           {/* Modernised Process Link CTA Button */}
-          <Link href="#books" className={`${styles.learnMoreBtn} w-full md:w-auto min-h-[48px] py-3 md:py-4 px-6 md:px-8 mt-6 flex items-center justify-center md:justify-between gap-4 rounded-full bg-blue-900 text-white font-semibold shadow-md hover:bg-blue-800 transition`}>
+          <Link href="#books" className={styles.learnMoreBtn}>
             <span className={styles.btnText}>Explore my publications and books</span>
-            <span className={`${styles.arrowCircle} flex shrink-0`}>
+            <span className={styles.arrowCircle}>
               {/* Custom SVG arrow for ultra-sharp rendering */}
-              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-5 h-5 stroke-current">
-                <path d="M5 12H19M19 12L12 5M19 12L12 19" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2"/>
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5 12H19M19 12L12 5M19 12L12 19" strokeLinecap="round" strokeLinejoin="round"/>
               </svg>
             </span>
           </Link>
