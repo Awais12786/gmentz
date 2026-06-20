@@ -5,20 +5,20 @@ import styles from './OurWork.module.css';
 
 const booksData = [
   {
-    category: "Educational Guide",
-    title: "Constitutional Sound Bites",
-    description: "150 Q&As about America's Founding documents",
-    features: ["U.S. Constitution & Bill of Rights", "Paperback & Kindle"],
+    category: "Personal Development",
+    title: "Quantum Bliss",
+    description: "The Quantum Mechanics of Happiness, Abundance, and Health.",
+    features: ["Personal Growth", "Paperback & Kindle"],
     image: "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80&w=400",
-    link: "https://www.amazon.com/stores/David-Shestokas/author/B002G6UAGU?ref=ap_rdr&shoppingPortalEnabled=true"
+    link: "https://www.amazon.com/stores/George-Mentz/author/B001K8E2I2"
   },
   {
-    category: "Historical Narrative",
-    title: "Creating the Declaration of Independence",
-    description: "Inside the minds of Jefferson and Adams",
-    features: ["American Founding History", "Paperback & Kindle"],
+    category: "Business & Success",
+    title: "Top 25 Greatest Business Books",
+    description: "A summary of the most impactful business literature ever written.",
+    features: ["Executive Education", "Paperback & Kindle"],
     image: "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&q=80&w=400",
-    link: "https://www.amazon.com/stores/David-Shestokas/author/B002G6UAGU?ref=ap_rdr&shoppingPortalEnabled=true"
+    link: "https://www.amazon.com/stores/George-Mentz/author/B001K8E2I2"
   }
 ];
 
@@ -45,7 +45,7 @@ export default function OurWork() {
             fontFamily: "'Outfit', 'Inter', sans-serif"
           }}
         >
-          Publications &amp; Books
+          Bestselling Publications
         </h2>
         <div
           style={{
@@ -65,8 +65,8 @@ export default function OurWork() {
             lineHeight: 1.6
           }}
         >
-          Explore David J. Shestokas&apos;s foundational books designed to make
-          America&apos;s legal history and constitutional principles accessible to everyone.
+          Explore Hon. George Mentz's foundational books designed to make
+          wealth management, legal history, and personal success accessible to everyone.
         </p>
       </div>
 

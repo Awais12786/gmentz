@@ -22,8 +22,8 @@ export default function Footer() {
           
           {/* Column 1: Brand Info */}
           <div className={styles.brandCol}>
-            <span className={styles.footerLogo}>David J. Shestokas</span>
-            <p className={styles.brandTagline}>Attorney, Arbitrator, and Author defending your Constitutional Rights.</p>
+            <span className={styles.footerLogo}>HON. GEORGE MENTZ</span>
+            <p className={styles.brandTagline}>International Lawyer, CEO of GAFM, and Bestselling Author defending Global Standards.</p>
             
             <ul className={styles.contactList}>
               <li className={styles.contactItem}>
@@ -33,7 +33,15 @@ export default function Footer() {
                     <polyline points="22,6 12,13 2,6"></polyline>
                   </svg>
                 </div>
-                <span>info@shestokas.com</span>
+                <span>inquiries@gmentz.com</span>
+              </li>
+              <li className={styles.contactItem}>
+                <div className={styles.contactIcon}>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <span>+1 (719) 555-0198</span>
               </li>
               <li className={styles.contactItem}>
                 <div className={styles.contactIcon}>
@@ -42,7 +50,7 @@ export default function Footer() {
                     <circle cx="12" cy="10" r="3"></circle>
                   </svg>
                 </div>
-                <span>Illinois, USA</span>
+                <span>Colorado Springs, Colorado, USA</span>
               </li>
             </ul>
           </div>
@@ -62,10 +70,10 @@ export default function Footer() {
           <div>
             <h4 className={styles.footerTitle}>Links</h4>
             <ul className={styles.footerLinks}>
-              <li><Link href="#about">About David</Link></li>
-              <li><Link href="#services">Services</Link></li>
-              <li><Link href="#books">Publications</Link></li>
-              <li><Link href="#testimonials">Testimonials</Link></li>
+              <li><Link href="#about">About</Link></li>
+              <li><Link href="#services">Global Advisory</Link></li>
+              <li><Link href="#books">Bestselling Books</Link></li>
+              <li><Link href="#contact">Contact</Link></li>
             </ul>
           </div>
 
@@ -81,9 +89,9 @@ export default function Footer() {
 
         {/* Bottom Copyright Row */}
         <div className={styles.footerBottom}>
-          <p>&copy; {new Date().getFullYear()} David J. Shestokas. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Hon. George Mentz. All rights reserved. Not acting as a public law firm.</p>
           <div className={styles.socialLinks}>
-            <Link href="https://www.linkedin.com/in/david-shestokas-5a507817/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <Link href="https://www.linkedin.com/in/georgementz/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
                 <rect x="2" y="9" width="4" height="12"></rect>

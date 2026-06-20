@@ -20,7 +20,7 @@ export default function CallToAction() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     console.log('Form Submitted:', formData);
-    setStatus('Thank you! Your message has been sent. David J. Shestokas will reach out to you shortly.');
+    setStatus('Thank you! Your message has been sent. Hon. George Mentz or his team will reach out to you shortly.');
     setFormData({ name: '', email: '', phone: '', message: '' });
   };
 
@@ -33,7 +33,7 @@ export default function CallToAction() {
         <div className={styles.ctaBlob2}></div>
         
         <div className={styles.ctaContent}>
-          <h2 className={styles.ctaTitle}>Ready to Protect Your Rights?</h2>
+          <h2 className={styles.ctaTitle}>Ready to Engage Hon. George Mentz?</h2>
           <p className={styles.ctaText}>
             Fill out the form below for a confidential consultation.
           </p>

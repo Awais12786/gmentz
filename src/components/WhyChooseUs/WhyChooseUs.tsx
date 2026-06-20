@@ -6,24 +6,24 @@ import styles from './WhyChooseUs.module.css';
 
 const featuresData = [
   {
-    icon: 'work_history',
-    title: '38+ Years Experience',
-    text: 'A long and distinguished career in civil litigation, arbitration, and criminal prosecution.'
+    icon: 'menu_book',
+    title: '100+ Books Published',
+    text: 'Prolific author covering topics from law to wealth management and personal success.'
   },
   {
-    icon: 'gavel',
-    title: 'State Arbitrator',
-    text: 'Appointed as a State of Illinois Arbitrator, resolving complex litigation cases.'
+    icon: 'public',
+    title: '10M+ Global Network',
+    text: 'Connected with millions of professionals worldwide through educational initiatives.'
   },
   {
-    icon: 'policy',
-    title: 'Constitutional Authority',
-    text: 'Author, speaker, and legal educator specializing in foundational American documents.'
+    icon: 'workspace_premium',
+    title: 'Triple ISO Certified Education Body',
+    text: 'Leading GAFM with premier internationally recognized ISO certifications.'
   },
   {
-    icon: 'shield',
-    title: 'Public Integrity Record',
-    text: 'Former Assistant State\'s Attorney and instrumental in expanding the AG\'s Public Integrity Bureau.'
+    icon: 'group',
+    title: '250K+ LinkedIn Followers',
+    text: 'A massive following engaging with global thought leadership and advisory content.'
   }
 ];
 
@@ -54,11 +54,11 @@ export default function WhyChooseUs() {
           </span>
           
           <h2 className={styles.trustHeading}>
-            Why Choose David J. <span className={styles.trustHighlight}>Shestokas.</span>
+            Unmatched Global <span className={styles.trustHighlight}>Credentials.</span>
           </h2>
           
           <p className={styles.trustDesc}>
-            David J. Shestokas combines extensive practical courtroom experience, public integrity service, and profound constitutional knowledge to provide outstanding legal consulting, litigation representation, and arbitration services.
+            Hon. George Mentz combines extensive practical leadership experience, public integrity service, and profound legal knowledge to provide outstanding consulting, representation, and executive education globally.
           </p>
           
           <Link href="#contact" className={styles.solidBtn}>

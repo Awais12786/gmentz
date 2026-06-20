@@ -6,21 +6,21 @@ import styles from './HowItWorks.module.css';
 const processSteps = [
   {
     stepNum: '01',
-    title: 'Initial Legal Assessment',
-    desc: 'We begin by analyzing the facts of your situation, reviewing documents, and identifying the key legal and constitutional questions at play.',
-    icon: 'find_in_page'
+    title: 'The Aspen Commission',
+    desc: 'Serving as Chairman, leading strategic initiatives and fostering educational advancement and public service.',
+    icon: 'account_balance'
   },
   {
     stepNum: '02',
-    title: 'Constitutional Review & Strategy',
-    desc: 'David J. Shestokas designs a tailored legal framework, leveraging deep constitutional expertise to build a robust course of action.',
-    icon: 'schema'
+    title: 'The Resource Exchange',
+    desc: 'Member of the Board of Directors, contributing governance and oversight to empower community resources.',
+    icon: 'group'
   },
   {
     stepNum: '03',
-    title: 'Action & Resolution',
-    desc: 'We initiate litigation, arbitration, or consulting processes to resolve your issue and defend your rights.',
-    icon: 'gavel'
+    title: 'The Winter Night Club',
+    desc: 'Past President of the prestigious organization, promoting civic engagement and cultural enrichment.',
+    icon: 'volunteer_activism'
   }
 ];
 
@@ -31,8 +31,8 @@ export default function HowItWorks() {
         
         {/* SECTION HEADER */}
         <div className={styles.processHeader}>
-          <span className={styles.processTagline}>Our Process</span>
-          <h2 className={styles.processHeading}>How It Works: Guided Legal Representation</h2>
+          <span className={styles.processTagline}>Leadership & Service</span>
+          <h2 className={styles.processHeading}>Board Memberships & Philanthropy</h2>
         </div>
 
         {/* TIMELINE CONTAINER */}

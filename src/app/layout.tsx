@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "David J. Shestokas | The People's Lawyer",
-  description: "Over 38 years of experience. Attorney, Arbitrator, and Author of Constitutional Sound Bites dedicated to upholding American liberty.",
+  title: "Hon. George Mentz | International Lawyer & CEO",
+  description: "International Lawyer, White House Commissioner, CEO of GAFM, and Bestselling Author dedicated to defending global standards.",
 };
 
 export default function RootLayout({

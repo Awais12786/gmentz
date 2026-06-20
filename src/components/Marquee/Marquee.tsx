@@ -2,10 +2,11 @@ import React from 'react';
 import styles from './Marquee.module.css';
 
 const marqueeItems = [
-  { value: '🎓', label: 'John Marshall Law School Cum Laude' },
-  { value: '🌍', label: 'Trinity College Dublin' },
-  { value: '🎙️', label: 'WGUF 98.9 Radio Host' },
-  { value: '⚖️', label: 'Illinois State Arbitrator' },
+  { value: '📰', label: 'The New York Times' },
+  { value: '📈', label: 'Wall Street Journal' },
+  { value: '🏆', label: 'Forbes' },
+  { value: '💼', label: 'Financial Times' },
+  { value: '🌐', label: 'Reuters' },
 ];
 
 export default function Marquee() {

@@ -28,10 +28,9 @@ export default function About() {
 
           {/* Main Organic Image Blob Mask */}
           <div className={styles.imageBlobMask}>
-            {/* Premium high-resolution student portrait styled placeholder */}
             <img 
-              src="/about-us.jpg" 
-              alt="David J. Shestokas - Attorney and Author" 
+              src="https://media.licdn.com/dms/image/v2/D4D12AQHC9PUu4o4Jsg/article-cover_image-shrink_180_320/B4DZVkuoSuHAAY-/0/1741151700526?e=1783555200&v=beta&t=v3fy_oQhMZ63Rum6lmF4oH3WnKlZH7zrdQamVAcYu0E" 
+              alt="Hon. George Mentz" 
             />
           </div>
 
@@ -43,26 +42,25 @@ export default function About() {
         {/* RIGHT COLUMN: CONTENT WRITING */}
         <div className={styles.contentColumn}>
           
-          {/* Welcome Tagline */}
-          <span className={styles.tagline}>The People's Lawyer</span>
+          <span className={styles.tagline}>Global Leader & Legal Expert</span>
           
           {/* Core Catchy Heading */}
           <h2 className={styles.heading}>
-            Meet David J. <span className={styles.highlight}>Shestokas</span>
+            Meet Comm'r George <span className={styles.highlight}>Mentz, JD, MBA, CWM®</span>
           </h2>
 
           {/* Main Paragraphs with precise semantic content formatting */}
           <p className={styles.description}>
-            David J. Shestokas earned his B.A. in Political Science from <strong>Bradley University</strong> and his Juris Doctor (cum laude) from <strong>The John Marshall Law School</strong>, where he served on the law review. He has also studied comparative constitutional law at <strong>Trinity College Dublin</strong>.
+            With over 30+ years of global experience, Hon. George Mentz is an internationally recognized lawyer, author, and education executive. He serves as the <strong>CEO of the Global Academy of Finance and Management (GAFM)</strong> and is the <strong>Chairman of the Civil Service Commission</strong>.
           </p>
 
           <p className={styles.description}>
-            Dedicated to defending citizens against government overreach, David's career includes expanding the Illinois Attorney General's Public Integrity Bureau. His mission is to empower individuals with constitutional knowledge and resolve legal disputes with honor and precision.
+            Renowned worldwide for his contributions to wealth management, economics, and international law, Mentz holds distinguished international titles including <strong>Lord of Ennerdale</strong> and <strong>Datuk Seri</strong>. His mission is to elevate professional standards and provide unparalleled advisory on a global scale.
           </p>
 
           {/* Modernised Process Link CTA Button */}
           <Link href="#books" className={styles.learnMoreBtn}>
-            <span className={styles.btnText}>Explore my publications and books</span>
+            <span className={styles.btnText}>Download Executive Bio</span>
             <span className={styles.arrowCircle}>
               {/* Custom SVG arrow for ultra-sharp rendering */}
               <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">

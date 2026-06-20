@@ -22,27 +22,26 @@ export default function Hero() {
             <path d="M20 100 C 30 50, 70 30, 100 20" stroke="#102A43" strokeWidth="1.5" fill="transparent"/>
           </svg>
 
-          <span className={styles.subtitle}>Constitutional Law & Arbitration</span>
+          <span className={styles.subtitle}>International Lawyer & CEO</span>
           <h1 className={styles.title}>
-            The People's Lawyer:<br />
-            Defending Your <span className={styles.highlight}>Constitutional</span><br />
-            Rights.
+            Hon. George Mentz:<br />
+            Defending Global Standards in <span className={styles.highlight}>Law, Wealth & Education.</span>
           </h1>
           <p className={styles.description}>
-            Over 38 years of experience. Attorney, Arbitrator, and Author of Constitutional Sound Bites dedicated to upholding American liberty.
+            International Lawyer, White House Commissioner, CEO of GAFM, and Bestselling Author.
           </p>
           
           <div className={styles.actions}>
             <Link href="#contact" className={`${styles.btn} ${styles.btnPrimary}`}>
-              Request a Free Consultation
+              Book a Consultation
             </Link>
-            <Link href="https://www.youtube.com/@ConstitutionalSoundBites" target="_blank" rel="noopener noreferrer" className={`${styles.btn} ${styles.btnPlay}`}>
+            <Link href="#" onClick={(e) => e.preventDefault()} className={`${styles.btn} ${styles.btnPlay}`}>
               <span className={styles.playIcon}>
                 <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                   <path d="M8 5V19L19 12L8 5Z"/>
                 </svg>
               </span>
-              Watch My Videos
+              View Credentials
             </Link>
           </div>
         </div>
@@ -59,8 +58,8 @@ export default function Hero() {
           {/* Main Student Image */}
           <div className={styles.imageContainer}>
             <Image 
-              src="https://media.licdn.com/dms/image/v2/D5603AQFVNR2o_rik9g/profile-displayphoto-crop_800_800/B56Zq8wkIQJkAI-/0/1764103440706?e=1783555200&v=beta&t=51u-ITqQRw1aeZ3zcVHr5d5IuJPjEJCVdtRQ73oFTg0" 
-              alt="David J. Shestokas - The People's Lawyer" 
+              src="https://media.licdn.com/dms/image/v2/D5603AQGxBxKZSGq8ig/profile-displayphoto-crop_800_800/B56Zz8q0uLJMAI-/0/1773765610710?e=1783555200&v=beta&t=M2ehRLHKGET9T-Dh8xWjx_Vneh5quk6wZR6ea0LByPI" 
+              alt="Hon. George Mentz" 
               width={320}
               height={480}
               unoptimized
@@ -74,8 +73,8 @@ export default function Hero() {
                 </svg>
               </div>
               <div className={styles.floatingText}>
-                <h4>38+ Years</h4>
-                <p>EXPERIENCE</p>
+                <h4>ISO 21001</h4>
+                <p>CERTIFIED</p>
               </div>
             </div>
           </div>

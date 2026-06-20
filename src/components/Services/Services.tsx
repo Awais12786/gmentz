@@ -7,31 +7,45 @@ import styles from './Services.module.css';
 // Using an array allows us to map the identical cards dynamically
 const servicesData = [
   {
-    title: 'Civil Litigation & Arbitration',
-    text: 'Serving as a State of Illinois Arbitrator and representing clients in complex civil litigation matters.',
-    icon: 'gavel',
+    title: 'GAFM Certification (ISO Certified)',
+    text: 'Global standards in professional certification and accredited executive education.',
+    icon: 'workspace_premium',
     blobClass: styles.blobBlue,
     link: '#contact',
   },
   {
-    title: 'Constitutional Law Consulting',
-    text: 'Consulting for individuals, organizations, and legal bodies on Constitutional principles and rights.',
-    icon: 'policy',
+    title: 'Wealth Management & Economics',
+    text: 'Expert advisory on global wealth management, economic strategy, and financial policy.',
+    icon: 'account_balance',
     blobClass: styles.blobGold,
     link: '#contact',
   },
   {
-    title: 'Pro Bono Representation',
-    text: 'Proud provider of pro bono legal representation and counsel, including Salvation Army legal services.',
-    icon: 'volunteer_activism',
+    title: 'International Law & Diplomacy',
+    text: 'Consulting for individuals, organizations, and governments on international law.',
+    icon: 'public',
     blobClass: styles.blobMint,
     link: '#contact',
   },
   {
-    title: 'Educational Speaking & Media',
-    text: 'Constitutional instruction, keynotes, and radio broadcasting as a host and commentator.',
-    icon: 'mic',
+    title: 'EdTech Accreditation',
+    text: 'Providing accreditation and academic standards for global EdTech and business programs.',
+    icon: 'school',
     blobClass: styles.blobPeach,
+    link: '#contact',
+  },
+  {
+    title: 'Keynote Speaking',
+    text: 'Delivering powerful insights on law, wealth, success, and international standards.',
+    icon: 'mic',
+    blobClass: styles.blobBlue,
+    link: '#contact',
+  },
+  {
+    title: 'Government Advisory',
+    text: 'Serving as a White House Commissioner and advising on civil service and government policy.',
+    icon: 'account_balance_wallet',
+    blobClass: styles.blobGold,
     link: '#contact',
   }
 ];
@@ -43,10 +57,10 @@ export default function Services() {
         
         {/* SECTION HEADER */}
         <div className={styles.servicesHeader}>
-          <span className={styles.tagline}>Services & Expertise</span>
-          <h2 className={styles.heading}>Professional Legal Services</h2>
+          <span className={styles.tagline}>Global Advisory & Legal Services</span>
+          <h2 className={styles.heading}>Professional Global Advisory</h2>
           <p className={styles.subheading}>
-            Dedicated to defending your rights, consulting on constitutional principles, and resolving disputes with integrity.
+            Delivering unparalleled expertise in wealth management, certification standards, and international law.
           </p>
         </div>
 

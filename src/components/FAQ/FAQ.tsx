@@ -6,24 +6,16 @@ import styles from './FAQ.module.css';
 
 const faqData = [
   {
-    question: 'What does a Constitutional Law Consultant do?',
-    answer: 'A consultant analyzes policies, case files, government actions, and legislation to ensure compliance with the U.S. Constitution and foundational legal principles.'
+    question: 'How can my institution become GAFM accredited?',
+    answer: 'Institutions can apply for GAFM accreditation by meeting our global standards for executive education. We review curriculums to ensure they align with ISO certified requirements for wealth management and business programs.'
   },
   {
-    question: 'How does the arbitration process work in Illinois?',
-    answer: 'Arbitration is an alternative dispute resolution method where a neutral arbitrator resolves civil disputes out of court, offering a faster and less formal process than standard courtroom litigation.'
+    question: 'Is Dr. Mentz available for international keynote speaking?',
+    answer: 'Yes, Dr. Mentz frequently travels globally to deliver keynote speeches on topics spanning international law, wealth management, personal success, and educational standards.'
   },
   {
-    question: 'What is David\'s background in public service?',
-    answer: 'David served as an Assistant State\'s Attorney in Cook County, Illinois, and played a significant role in expanding the Illinois Attorney General\'s Public Integrity Bureau.'
-  },
-  {
-    question: 'How can I obtain a copy of his books?',
-    answer: 'His books, including "Constitutional Sound Bites", are widely available in paperback, audiobook, and Kindle formats on Amazon and other major bookstores.'
-  },
-  {
-    question: 'Are consultation sessions confidential?',
-    answer: 'Yes, absolutely. All legal consultations are strictly confidential, adhering to attorney-client privilege guidelines.'
+    question: 'What areas of international law does he consult on?',
+    answer: 'He provides expert consulting on global economic policies, international wealth management regulations, and the intersection of educational standards with international legal frameworks.'
   }
 ];
 
@@ -45,15 +37,15 @@ export default function FAQ() {
             <span className={styles.tagline}>Get Answers</span>
             <h2 className={styles.heading}>Frequently Asked <span>Questions</span></h2>
             <p className={styles.description}>
-              Find answers to common inquiries regarding David J. Shestokas\'s practice areas, books, constitutional consulting, and arbitration.
+              Find answers to common inquiries regarding Hon. George Mentz's practice areas, books, consulting, and GAFM accreditation.
             </p>
             
             <div className={styles.supportBox}>
-              <h3 className={styles.supportTitle}>Have a unique case?</h3>
+              <h3 className={styles.supportTitle}>Looking for Expert Advisory?</h3>
               <p className={styles.supportText}>
-                David is available for consulting, keynotes, and media appearances. Reach out to discuss your specific needs.
+                Hon. George Mentz is available for consulting, keynotes, and media appearances. Reach out to discuss your specific needs.
               </p>
-              <Link href="#contact" className={styles.btn}>Contact David</Link>
+              <Link href="#contact" className={styles.btn}>Contact George</Link>
             </div>
           </div>
 

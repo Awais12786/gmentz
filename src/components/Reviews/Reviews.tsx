@@ -7,46 +7,25 @@ import styles from './Reviews.module.css';
 
 const reviewsData = [
   {
-    initials: 'SS',
+    initials: 'ES',
     color: '#102A43',
-    name: 'Sam Sewell',
-    title: 'Director at Best Self USA',
-    text: '"David is brilliant! He is very competent and honorable. He has wisdom to add to all he does."'
+    name: 'Enrico Salvagni',
+    title: 'Professional Colleague',
+    text: '"A visionary Pioneer in professional education. George Mentz consistently demonstrates an unparalleled commitment to elevating global standards."'
   },
   {
-    initials: 'DM',
+    initials: 'AH',
     color: '#FFB800',
-    name: 'Dayna McColley',
-    title: 'Constitutional Studies Advocate',
-    text: '"David\'s ability to explain complex constitutional concepts in such a clear, engaging manner is truly impressive. His books and teaching have helped me appreciate the brilliance of our founding documents."'
+    name: 'Dr. Abdulrahman Hashem',
+    title: 'Industry Expert',
+    text: '"Constantly shows integrity, honesty and professionalism. His guidance and expertise are highly respected in the international community."'
   },
   {
-    initials: 'RJ',
+    initials: 'MJ',
     color: '#102A43',
-    name: 'Robert Jenkins',
-    title: 'Senior Partner, Jenkins & Associates',
-    text: '"I have had the pleasure of co-counseling with David on several complex constitutional cases. His profound understanding of the law and meticulous attention to detail are unparalleled."'
-  },
-  {
-    initials: 'EW',
-    color: '#486581',
-    name: 'Eleanor Wright',
-    title: 'Former Client',
-    text: '"When my constitutional rights were challenged, David provided not only exceptional legal representation but also genuine compassion. He is exactly the advocate you want in your corner."'
-  },
-  {
-    initials: 'MT',
-    color: '#FFB800',
-    name: 'Marcus Thompson',
-    title: 'Legal Scholar & Author',
-    text: '"David Shestokas is a rare breed of attorney who combines deep historical knowledge with practical litigation skills. His insights into constitutional originalism are consistently brilliant."'
-  },
-  {
-    initials: 'LB',
-    color: '#102A43',
-    name: 'Laura Bennett',
-    title: 'Business Owner',
-    text: '"The arbitration services provided by David were efficient, fair, and incredibly professional. He resolved our dispute with a level of insight that saved us years of litigation."'
+    name: 'Michael Johnson',
+    title: 'Executive Director',
+    text: '"Hon. George Mentz is an exceptional leader and visionary in the fields of international law and wealth management. His insights are transformative."'
   }
 ];
 
