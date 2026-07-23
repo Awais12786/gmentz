@@ -35,10 +35,10 @@ export default function Hero() {
             <Link href="#contact" className={`${styles.btn} ${styles.btnPrimary}`}>
               Book a Consultation
             </Link>
-            <Link href="#" onClick={(e) => e.preventDefault()} className={`${styles.btn} ${styles.btnPlay}`}>
+            <Link href="#about" className={`${styles.btn} ${styles.btnPlay}`}>
               <span className={styles.playIcon}>
                 <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M8 5V19L19 12L8 5Z"/>
+                  <path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2h12c1.1 0 2-.9 2-2V8l-6-6zm-3 15.5l-4-4 1.41-1.41 2.59 2.58 5.17-5.17 1.41 1.41-6.58 6.59z"/>
                 </svg>
               </span>
               View Credentials
@@ -58,8 +58,8 @@ export default function Hero() {
           {/* Main Student Image */}
           <div className={styles.imageContainer}>
             <Image 
-              src="https://media.licdn.com/dms/image/v2/D5603AQGxBxKZSGq8ig/profile-displayphoto-crop_800_800/B56Zz8q0uLJMAI-/0/1773765610710?e=1783555200&v=beta&t=M2ehRLHKGET9T-Dh8xWjx_Vneh5quk6wZR6ea0LByPI" 
-              alt="Hon. George Mentz" 
+              src="/hero_law_wealth.png" 
+              alt="Hon. George Mentz - International Lawyer & CEO" 
               width={320}
               height={480}
               unoptimized

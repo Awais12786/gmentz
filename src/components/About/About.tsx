@@ -29,7 +29,7 @@ export default function About() {
           {/* Main Organic Image Blob Mask */}
           <div className={styles.imageBlobMask}>
             <img 
-              src="https://media.licdn.com/dms/image/v2/D4D12AQHC9PUu4o4Jsg/article-cover_image-shrink_180_320/B4DZVkuoSuHAAY-/0/1741151700526?e=1783555200&v=beta&t=v3fy_oQhMZ63Rum6lmF4oH3WnKlZH7zrdQamVAcYu0E" 
+              src="https://media.licdn.com/dms/image/v2/D5603AQGxBxKZSGq8ig/profile-displayphoto-crop_800_800/B56Zz8q0uLJMAI-/0/1773765610710?e=1786579200&v=beta&t=mKIUTGY2UKbpWHjkcGOoZJBdAg2pC6LPxXllRRwfqgc" 
               alt="Hon. George Mentz" 
             />
           </div>
